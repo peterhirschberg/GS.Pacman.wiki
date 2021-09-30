@@ -5,7 +5,9 @@ The game runs fine on a stock GS, but you must have more than 1mb of RAM install
 
 ### Controls
 
-- W/A/S/D - movement
+- W/A/S/D - Player movement
+
+- Numpad - Player movement _(untested)_
 
 - 1 - Start game
 - 9 - Skip rack
