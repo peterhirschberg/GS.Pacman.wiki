@@ -5,15 +5,15 @@ The game runs fine on a stock GS, but you must have more than 1mb of RAM install
 
 ### Controls
 
-- W/A/S/D - Player movement
+- **W/A/S/D** - Player movement
 
-- Numpad - Player movement _(untested)_
+- **Numpad** - Player movement _(untested)_
 
-- 1 - Start game
-- 9 - Skip rack
-- J - Enable joystick (see note below)
-- K - Disable joystick (default)
-- [Apple]Q - Quit
+- **1** - Start game
+- **9** - Skip rack
+- **J** - Enable joystick (see note below)
+- **K** - Disable joystick (default)
+- **[Apple]Q** - Quit
 
 ### Notes on using a joystick
 Due to the nature of how joysticks work (they use timing loops) using a joystick will substantially slow down the game. I will look into optimizing this in the future as the game does not require analog control, but be advised.
