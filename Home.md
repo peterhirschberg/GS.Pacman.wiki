@@ -1,5 +1,8 @@
 ## Welcome to the GS Pac-Man wiki!
 
+### System Requirements
+The game runs fine on a stock GS, but you must have more than 1mb of RAM installed. I'm not sure of the exact requirement but I am running it on my machine with 8mb (the max). In the future I will try and get rid of the large memory requirement.
+
 ### Controls
 
 - W/A/S/D - movement
