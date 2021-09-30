@@ -7,10 +7,11 @@ The game runs fine on a stock GS, but you must have more than 1mb of RAM install
 
 - W/A/S/D - movement
 
-- 1 - start game
-- 9 - skip rack
-- J - enable joystick (see note below)
-- K - disable joystick (default)
+- 1 - Start game
+- 9 - Skip rack
+- J - Enable joystick (see note below)
+- K - Disable joystick (default)
+- [Apple]Q - Quit
 
 ### Notes on using a joystick
 Due to the nature of how joysticks work (they use timing loops) using a joystick will substantially slow down the game. I will look into optimizing this in the future as the game does not require analog control, but be advised.
