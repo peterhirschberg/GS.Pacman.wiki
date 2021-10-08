@@ -1,13 +1,11 @@
 ## Welcome to the GS Pac-Man wiki!
 
 ### System Requirements
-The game should run fine on a stock GS, but you must have more than 1mb of RAM installed. I'm not sure of the exact requirement but I am running it on my machine with 8mb (the max). If you have a more modest amount of RAM installed and are experiencing crashes or hangs, try launching with no inits or DAs, and shift-booting your machine.
+The game should run fine on a stock GS, but you must have more than 1mb of RAM installed. I'm not sure of the exact requirement but I am running it on my machine with 8mb (the max). If you have a more modest amount of RAM installed and are experiencing crashes or hangs, try launching with no inits or DAs by "shift-booting" your machine.
 
 ### Controls
 
 - **W/A/S/D** - Player movement
-
-- **Numpad** - Player movement _(untested)_
 
 - **1** - Start game
 - **8** - Enable "Cheat Mode". Ghosts will no longer harm you but no points will be awarded.
