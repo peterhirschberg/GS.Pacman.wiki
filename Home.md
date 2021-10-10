@@ -1,7 +1,11 @@
 ## Welcome to the GS Pac-Man wiki!
 
+### Problems?
+
+If you are experiencing problems running the game, please report it in the [Issues](https://github.com/peterhirschberg/GS.Pacman/issues) area. Please include a screenshot, a description of the problem, the version of the game you are running, and your system configuration.
+
 ### System Requirements
-The game should run fine on a stock GS, but you must have more than 1mb of RAM installed. I'm not sure of the exact requirement but I am running it on my machine with 8mb (the max). If you have a more modest amount of RAM installed and are experiencing crashes or hangs, try launching with no inits or DAs by "shift-booting" your machine.
+The game should run fine on a stock GS, but you must have more than 1mb of RAM installed. I'm not sure of the exact requirement but I am running it on my machine with 8mb (the max). If you have a more modest amount of RAM installed and are experiencing crashes or hangs, try launching with no inits or DAs by "shift-booting" your machine. As noted above, if you are still experiencing problems, please [report it](https://github.com/peterhirschberg/GS.Pacman/issues).
 
 ### Controls
 
